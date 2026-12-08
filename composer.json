@@ -29,7 +29,6 @@
         "laravel/pao": "^1.0.6",
         "laravel/pint": "^1.32.1",
         "laravel/sail": "^1.68",
-        "laravel/vet": "^0.2.1",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.9.3",
         "pestphp/pest": "^5.3",
@@ -139,8 +138,7 @@
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true,
-            "php-http/discovery": true,
-            "laravel/vet": true
+            "php-http/discovery": true
         },
         "policy": {
             "abandoned": {

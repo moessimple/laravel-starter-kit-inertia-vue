@@ -151,18 +151,9 @@ Built in:
 
 For your project:
 
-1. **Record the packages you trust.** The kit ships [Vet](https://github.com/laravel/vet),
-   which shows the code an update is about to write into `vendor/`. A new project starts
-   without trust entries, so Composer reports `Vet has no trust entry`. Record what
-   `composer setup` installed and commit `vet.json`:
-
-   ```bash
-   ./vendor/bin/vet --init
-   ```
-
-2. **Turn on Dependabot alerts and security updates** in the repository settings. GitHub
+1. **Turn on Dependabot alerts and security updates** in the repository settings. GitHub
    then checks your lockfiles against new advisories and opens a fix pull request.
-3. **Optional: wait before taking new releases.** With a cooldown, Composer and npm skip
+2. **Optional: wait before taking new releases.** With a cooldown, Composer and npm skip
    releases younger than three days when they resolve dependencies. Add it to `config` in
    `composer.json`:
 
